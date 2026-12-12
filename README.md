@@ -60,21 +60,11 @@ I am a data science major at Alexandria University — but my real education cam
 | Layer | Tools |
 | :--- | :--- |
 | Game Engines | Unity (C#), Godot |
-| Languages | C#, C, C++, Python, R, Java, JavaScript, TypeScript, Assembly, HLSL |
-| Compilers & Systems | Custom language (Y#), 8 compilers/interpreters, Unix shell in C |
+| Languages | C#, C, C++, Python, R, Java, JavaScript, TypeScript, Assembly · HLSL |
 | Frameworks | Angular, Flask, Django, Node.js, Flutter |
 | Data & ML | Pandas, NumPy, Scikit-Learn, XGBoost, Streamlit |
 | Cloud / DevOps | AWS (EC2, S3, Lambda), Docker, GitHub Actions, Firebase |
-| Creative Tools | Unity, Pixelorama, LMMS, Krita, Blender |
-
-Full stack:
-
-- Languages · C#, C, C++, Python, R, Java, JavaScript, TypeScript, Assembly
-- Engines · Unity, Godot
-- Web · Angular, Flask, Django, Node.js, Flutter
-- Data/ML · Pandas, NumPy, Scikit-Learn, XGBoost, Streamlit
-- Cloud · AWS (EC2, S3, Lambda), Docker, GitHub Actions
-- Creative · Pixelorama, LMMS, Krita, Blender, HLSL
+| Creative Tools | Pixelorama, LMMS, Krita, Blender |
 
 ---
 
@@ -169,12 +159,6 @@ Currently exploring:
 ---
 
 ## `>_ connect`
-
-| Platform | Reach me at |
-| :--- | :--- |
-| Portfolio | [youssefamr-thesolodev.web.app](https://youssefamr-thesolodev.web.app) |
-| LinkedIn | [linkedin.com/in/youssef-amr-2ba9962b5](https://www.linkedin.com/in/youssef-amr-2ba9962b5/) |
-| Email | [youssefamr.thesolodev@gmail.com](mailto:youssefamr.thesolodev@gmail.com) |
 
 ```bash
 $ ping youssef
